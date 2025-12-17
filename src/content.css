@@ -1,0 +1,51 @@
+.content {
+  padding: 20px;
+  margin-left: 250px;
+  margin-right: 300px;
+  min-height: 100vh;
+  height: 100%;
+  background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
+}
+
+.content h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #e0e7ff;
+  text-shadow: 0 0 10px rgba(99, 102, 241, 0.3);
+}
+
+.content p {
+  font-size: 1.125rem;
+  color: #c7d2fe;
+}
+
+.content .tile {
+  display: block;
+  width: 100%;
+  padding: 1rem;
+  margin: 0.5rem 0;
+  background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
+  color: #e0e7ff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  text-align: left;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+}
+
+.content .tile:hover {
+  background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(99, 102, 241, 0.3);
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+@media (max-width: 768px) {
+  .content {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
